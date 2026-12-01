@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Tasky</string>
+
+    <!-- Main Screen -->
+    <string name="main_toolbar_subtitle">Field Task Dispatcher</string>
+    <string name="empty_tasks_title">No tasks yet</string>
+    <string name="empty_tasks_subtitle">Tap the + button below to create your first field task.</string>
+    <string name="cd_add_task">Add new task</string>
+
+    <!-- Item Ticket -->
+    <string name="sample_task_title">Fiber Node Failure</string>
+    <string name="sample_task_location">Sector 3 - Main Building</string>
+    <string name="sample_task_status">Pending</string>
+    <string name="cd_task_photo">Task photo</string>
+    <string name="cd_location_icon">Location</string>
+    <string name="cd_open_task_details">View task details</string>
+
+    <!-- Add Task Screen -->
+    <string name="title_create_task">Create Task</string>
+    <string name="label_photo_picker">Attach Task Photo</string>
+    <string name="hint_photo_picker">Tap to choose an image for this task</string>
+    <string name="cd_selected_photo">Selected task photo</string>
+    <string name="section_task_details">Task Details</string>
+    <string name="hint_task_title">Task Title (e.g. Generator Maintenance)</string>
+    <string name="hint_task_location">Location / Site (e.g. Sector 4, Main Hall)</string>
+    <string name="label_task_status">Status</string>
+    <string name="status_pending">Pending</string>
+    <string name="status_in_progress">In Progress</string>
+    <string name="status_completed">Completed</string>
+    <string name="action_save_task">Save Task</string>
+
+    <!-- Ticket Detail Screen -->
+    <string name="title_task_details">Task Details</string>
+    <string name="label_site_location">Site Location</string>
+    <string name="section_update_status">Update Status</string>
+    <string name="action_mark_in_progress">Mark as In Progress</string>
+    <string name="action_mark_completed">Mark as Completed</string>
+    <string name="cd_navigate_back">Navigate back</string>
+</resources>

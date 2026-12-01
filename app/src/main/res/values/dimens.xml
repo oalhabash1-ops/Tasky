@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Screen & Section Spacing -->
+    <dimen name="screen_padding_horizontal">16dp</dimen>
+    <dimen name="screen_padding_vertical">16dp</dimen>
+    <dimen name="section_spacing">24dp</dimen>
+    <dimen name="field_spacing">16dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="list_bottom_padding_for_fab">96dp</dimen>
+
+    <!-- Component Radii & Borders -->
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="control_corner_radius">14dp</dimen>
+    <dimen name="thumbnail_corner_radius">12dp</dimen>
+    <dimen name="stroke_width_thin">1dp</dimen>
+    <dimen name="stroke_width_medium">1.5dp</dimen>
+
+    <!-- Sizes & Touch Targets -->
+    <dimen name="button_min_height">54dp</dimen>
+    <dimen name="min_touch_target">48dp</dimen>
+    <dimen name="task_thumb_size">76dp</dimen>
+    <dimen name="photo_picker_height">188dp</dimen>
+    <dimen name="detail_photo_height">220dp</dimen>
+    <dimen name="fab_margin">20dp</dimen>
+
+    <!-- Typography -->
+    <dimen name="text_screen_title">22sp</dimen>
+    <dimen name="text_detail_title">22sp</dimen>
+    <dimen name="text_card_title">16sp</dimen>
+    <dimen name="text_section_label">13sp</dimen>
+    <dimen name="text_body">15sp</dimen>
+    <dimen name="text_supporting">13sp</dimen>
+    <dimen name="text_badge">11sp</dimen>
+    <dimen name="text_button">15sp</dimen>
+</resources>

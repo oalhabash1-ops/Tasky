@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand & Accent Colors (Light Productivity & Field Operations Theme) -->
+    <color name="color_primary">#2563EB</color>
+    <color name="color_primary_variant">#1D4ED8</color>
+    <color name="color_on_primary">#FFFFFF</color>
+    <color name="color_primary_container">#DBEAFE</color>
+    <color name="color_on_primary_container">#1E3A8A</color>
+
+    <color name="color_secondary">#0284C7</color>
+    <color name="color_on_secondary">#FFFFFF</color>
+    <color name="color_secondary_container">#E0F2FE</color>
+    <color name="color_on_secondary_container">#0C4A6E</color>
+
+    <!-- Surfaces & Backgrounds -->
+    <color name="color_background">#F6F8FC</color>
+    <color name="color_surface">#FFFFFF</color>
+    <color name="color_surface_elevated">#EFF4FA</color>
+    <color name="color_stroke">#CBD5E1</color>
+    <color name="color_divider">#E2E8F0</color>
+    <color name="color_ripple">#140F172A</color>
+
+    <!-- Text Colors -->
+    <color name="color_text_primary">#0F172A</color>
+    <color name="color_text_secondary">#475569</color>
+    <color name="color_text_hint">#64748B</color>
+
+    <!-- Semantic Status Colors -->
+    <color name="color_success">#047857</color>
+    <color name="color_on_success">#FFFFFF</color>
+    <color name="color_success_container">#D1FAE5</color>
+
+    <color name="color_status_bg">#E0F2FE</color>
+    <color name="color_status_stroke">#BAE6FD</color>
+    <color name="color_status_text">#0369A1</color>
+
+    <color name="color_pending_bg">#FEF3C7</color>
+    <color name="color_pending_text">#B45309</color>
+    <color name="color_completed_bg">#D1FAE5</color>
+    <color name="color_completed_text">#047857</color>
+
+    <color name="color_warning">#D97706</color>
+    <color name="color_error">#DC2626</color>
+    <color name="color_on_error">#FFFFFF</color>
+</resources>
